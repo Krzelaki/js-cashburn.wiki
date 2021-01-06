@@ -21,5 +21,5 @@ import Chart from "./components/Chart";</pre>
 
 <h3>Good to know literature:</h3>
 <div>Clean Code by Robert C. Martin</div>
-<div>Test Driven Development by Kent Beck</div>
 <div>Clean Architecture by Robert C. Martin</div>
+<div>Test Driven Development by Kent Beck</div>
