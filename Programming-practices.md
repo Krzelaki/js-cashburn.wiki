@@ -5,7 +5,7 @@
 <h3>Importing modules:</h3> 
 <div>First external modules like react, mobx, then modules from project.</div>
 <div>Example: </div>
-<pre>import { toJS } from "mobx";
+<pre>import { toJS } from "mobx";<br></br>
 import Chart from "./components/Chart";</pre>
 
 <h3>SOLID:</h3>
