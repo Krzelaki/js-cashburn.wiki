@@ -1,4 +1,5 @@
-https://docs.docker.com/engine/reference/commandline/run/
+https://docs.docker.com/engine/reference/commandline/run/  
+
 https://www.docker.com/sites/default/files/d8/2019-09/docker-cheat-sheet.pdf
 
 docker build -t name  // build image 
