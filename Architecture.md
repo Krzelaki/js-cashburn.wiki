@@ -5,3 +5,5 @@
 # Catalogue structure
 
 TBD
+Remember to:
+- add folder for global css
